@@ -1,0 +1,3 @@
+from .drugs_extractor import extract_drugs
+from .pubmed_extractor import extract_pubmed
+from .clinical_trials_extractor import extract_clinical_trials
